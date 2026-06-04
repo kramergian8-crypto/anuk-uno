@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+@theme {
+  --font-fredoka: 'Fredoka', sans-serif;
+  --font-nunito: 'Nunito', sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: #0f0f1a;
+  font-family: 'Nunito', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+#root {
+  min-height: 100svh;
+}
+
+.font-fredoka { font-family: 'Fredoka', sans-serif; }
+.font-nunito  { font-family: 'Nunito', sans-serif; }
